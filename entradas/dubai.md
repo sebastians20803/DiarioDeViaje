@@ -12,3 +12,7 @@ Dubái es una ciudad ultramoderna y emirato de los Emiratos Árabes Unidos, famo
 -Experiencias Únicas: Haz una excursión al desierto con cena incluida y recorre los zocos de oro y especias en Deira.
 
 -Cultura y vestimenta: Aunque es moderno, se recomienda vestir recatado en lugares públicos y obligatorio cubrirse en mezquitas.
+​
+## Foto
+
+![](https://estoesfrancia.com/wp-content/uploads/2024/04/subir-torre-eiffel.jpg))
