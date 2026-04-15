@@ -15,7 +15,7 @@ Dubái es una ciudad ultramoderna y emirato de los Emiratos Árabes Unidos, famo
 ​
 ## Foto
 
-![](https://estoesfrancia.com/wp-content/uploads/2024/04/subir-torre-eiffel.jpg)
+![](https://img.freepik.com/fotos-premium/horizonte-dubai-noche_983784-407.jpg?semt=ais_hybrid&w=740&q=80)
 
 ## Informacion
 
