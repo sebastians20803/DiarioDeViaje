@@ -11,3 +11,6 @@ Roma, la "Ciudad Eterna", es la capital de Italia y una metrópoli histórica a 
 -Ciudad del Vaticano: Basílica de San Pedro y Museos Vaticanos (con la Capilla Sixtina).
 
 -Plazas y Fuentes: Fontana di Trevi, Piazza Navona, Plaza de España y Piazza del Popolo.
+​
+## Foto
+![](https://images.unsplash.com/photo-1552832230-c0197dd311b5?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cm9tZXxlbnwwfHwwfHx8MA%3D%3D)
