@@ -11,3 +11,7 @@ Londres, capital del Reino Unido y de Inglaterra, es una de las metrópolis más
 -Vistas Gratuitas: Reserva plaza en el Sky Garden para vistas panorámicas sin pagar.
 
 -Museos Gratuitos: La mayoría de los grandes museos, como el British Museum, National Gallery y Tate Modern, son gratuitos.
+
+
+## Foto
+![](https://media.viviendodeviaje.com/londres/que-ver-en-londres-big-ben.webp)
