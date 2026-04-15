@@ -15,3 +15,7 @@ Londres, capital del Reino Unido y de Inglaterra, es una de las metrópolis más
 
 ## Foto
 ![](https://media.viviendodeviaje.com/londres/que-ver-en-londres-big-ben.webp)
+
+## Informacion
+
+Londres es un vibrante centro global de finanzas, cultura, arte y turismo, famoso por combinar historia milenaria (fundada por romanos) con modernidad. Destaca por monumentos como el Big Ben, el Museo Británico y el Palacio de Buckingham, junto a una gran diversidad multicultural.
